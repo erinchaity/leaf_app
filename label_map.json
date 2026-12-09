@@ -1,0 +1,16 @@
+{
+ "Coffee-Healthy": 0,
+ "Coffee-Leaf_rust": 1,
+ "Coffee-Phoma": 2,
+ "Maize-Common_rust": 3,
+ "Maize-Healthy": 4,
+ "Maize-Maize_Lethal_Necrosis": 5,
+ "Maize-Maize_Streak_Virus": 6,
+ "Maize-Northern_Leaf_Blight": 7,
+ "Rice-Healthy": 8,
+ "Rice-Leaf_Blast": 9,
+ "Tomato-Early_blight": 10,
+ "Tomato-Healthy": 11,
+ "Tomato-Septoria_leaf_spot": 12,
+ "Tomato-Yellow_Leaf_Curl_Virus": 13
+}
